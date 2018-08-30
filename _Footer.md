@@ -1,0 +1,7 @@
+2: Should first refer to some of the standard algorithm methods (Cooley-Tukey with Danielson-Lanczos, Prime-factor, etc..) to get a general idea. Code should be similar in time complexity, but can be our own implementation in C#. 
+Important is that in addition we'll be integrating graphics with the algorithm; should focus on this and ease of use (instead of trying to rival speed of algorithm, etc). 
+3: C#? 
+-
+1. What's the timeline?
+2. Can implement graphics after the algorithm is finished. But before/during, should we include a way to create multiple different simple signals to be computed by the FFT?
+3. Way to read signal information from file type, write to. 
