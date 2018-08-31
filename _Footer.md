@@ -20,3 +20,6 @@ Important is that in addition we'll be integrating graphics with the algorithm; 
 10. How should we divide the programming? I'd like to have some code to construct and represent signals which we could then pass into the FFT, possibly before we start on the actual FFT algorithm.
 11. Working with complex DFT would make for a better program than just the real DFT, I believe. what's your opinion?
 
+12. I've been reading what this guy did and we can use this as a starting point possibly?
+https://www.nayuki.io/page/how-to-implement-the-discrete-fourier-transform
+
