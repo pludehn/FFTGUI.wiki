@@ -8,3 +8,6 @@ Important is that in addition we'll be integrating graphics with the algorithm; 
 4. What's the timeline?
 5. Can implement graphics after the algorithm is finished. But before/during, should we include a way to create multiple different simple signals to be computed by the FFT?
 6. Way to read signal information from file type, write to. 
+
+4. I was thinking maybe a month or so for the timeline? what do you think?
+5. C# works for me. So are we going to use a framework like .net? or something else?
