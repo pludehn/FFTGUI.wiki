@@ -12,3 +12,11 @@ Important is that in addition we'll be integrating graphics with the algorithm; 
 4. I was thinking maybe a month or so for the timeline? what do you think?
 5. C# works for me. So are we going to use a framework like .net? or something else?
 6. From what I've read openGL is best for c or c++ unless we do something like this https://www.codeproject.com/Articles/749543/OpenGL-in-NET-Getting-Started
+
+4. I think that's reasonable. 
+5. I don't have a great understanding of it at the moment, but I think it's worth looking at.
+6. I saw that, it looked like it would be straightforward to implement in C# compared to C/C++. I think it'd be a good idea.
+
+7. How should we divide the programming? I'd like to have some code to construct and represent signals which we could then pass into the FFT, possibly before we start on the actual FFT algorithm.
+8. Working with complex DFT would make for a better program than just the real DFT, I believe. what's your opinion?
+
