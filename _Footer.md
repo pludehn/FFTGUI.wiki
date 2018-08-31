@@ -11,3 +11,4 @@ Important is that in addition we'll be integrating graphics with the algorithm; 
 
 4. I was thinking maybe a month or so for the timeline? what do you think?
 5. C# works for me. So are we going to use a framework like .net? or something else?
+6. From what I've read openGL is best for c or c++ unless we do something like this https://www.codeproject.com/Articles/749543/OpenGL-in-NET-Getting-Started
