@@ -1,1 +1,17 @@
-In addition to eventually using OpenGL for 2D, I've been reading about the brief guide posted for the graphics interface using the GDI/GDI+ system, and it looks like it would be better to implement in the Windows Presentation Foundation API. It's their most up to date system and it's based on Direc3D, which apparently is just built on top of DirectX. I figured I'd start working on this for the signal generator code, I think it'd be helpful to have a visual. 
+WPF: 
+1. Initialize MainWindow. Have .xaml and .xaml.cs.
+
+Add Canvas to draw on (There are multiple types, Canvas is simplest):
+1. Add in MainWindow.xaml
+<Canvas Name="Main" Background="White" Loaded="Draw_Graphics" MouseDown="Canvas_MouseDown_1" MouseMove="Canvas_MouseMove_1">
+		<Canvas HorizontalAlignment="Left" Height="393" Margin="10,10,0,0" VerticalAlignment="Top" Width="762"/></Canvas>
+2. By default, most of the Canvas attributes will be filled in. Add MouseDown = "Canvas_MouseDown_1" and MouseMove="Canvas_MouseMove_1". These are the only ones that need to be added, and make sure background color is set.
+
+
+Adding Event handler function(This case MouseEvent):
+1. Add "MouseButtonEventHandler paintSurface"
+2. private void Canvas_MouseDown_1(object sender, System.Windows.Input.MouseButtonEventArgs e)
+{ 
+//code
+}
+
