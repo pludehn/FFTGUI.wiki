@@ -8,6 +8,7 @@ Add Canvas to draw on (There are multiple types, Canvas is simplest):
 2. By default, most of the Canvas attributes will be filled in. Add MouseDown = "Canvas_MouseDown_1" and MouseMove="Canvas_MouseMove_1". These are the only ones that need to be added, and make sure background color is set.
 
 
+
 Adding Event handler function(This case MouseEvent):
 1. Add "MouseButtonEventHandler paintSurface"
 2. private void Canvas_MouseDown_1(object sender, System.Windows.Input.MouseButtonEventArgs e)
