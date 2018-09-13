@@ -15,3 +15,6 @@ a. x in Triangle, Sawtooth and Square is an integer for the number of harmonics 
 notes:
 1. I would change WriteToFile() Streamwriter location to your own directory/text file. It will write all datapoints in Output to the text file in a formatted way.
 
+Edit: 
+1. Updated units so that they were consistent. It also does not create signals that are very pleasant to look at, but it works mathematically. Some revisions should be made for graphics.
+
